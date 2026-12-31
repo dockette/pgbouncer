@@ -22,7 +22,7 @@ A thin republish of `dhi.io/pgbouncer` under the `dockette/pgbouncer` name on Do
 
 ## Features
 
-- PgBouncer `1.26.0` on the upstream `dhi.io/pgbouncer` image
+- PgBouncer `1.26.2` on the upstream `dhi.io/pgbouncer` image
 - Pool port `6432`
 - Config and userlist come from mounted files
 
@@ -57,12 +57,12 @@ default_pool_size = 20
 
 | Version | Release |
 |---------|---------|
-| `dockette/pgbouncer:1.26.0-YYYY.MM.DD` | release `YYYY.MM.DD`; pin this one |
-| `dockette/pgbouncer:1.26.0` | latest release |
+| `dockette/pgbouncer:1.26.2-YYYY.MM.DD` | release `YYYY.MM.DD`; pin this one |
+| `dockette/pgbouncer:1.26.2` | latest release |
 | `dockette/pgbouncer:YYYY.MM.DD` | release `YYYY.MM.DD` |
 | `dockette/pgbouncer:latest` | latest build of `master` |
 
-All versions build on `dhi.io/pgbouncer:1.26.0`. Releases are listed on [GitHub](https://github.com/dockette/pgbouncer/releases).
+All versions build on `dhi.io/pgbouncer:1.26.2`. Releases are listed on [GitHub](https://github.com/dockette/pgbouncer/releases).
 A PgBouncer upgrade is a release too.
 
 ## Development
